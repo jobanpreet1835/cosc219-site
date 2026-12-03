@@ -14,7 +14,7 @@ const rating = document.querySelector("#rating");
 const loadButton = document.querySelector("#load");
 const errorMessage = document.querySelector("#error-message");
 
-const DATA_URL = "data/trails.json";
+const DATA_URL = "data/broken.json";
 
 function show(state) {
   for (const [name, panel] of Object.entries(panels)) {

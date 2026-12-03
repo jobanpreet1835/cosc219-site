@@ -35,7 +35,7 @@ function jqLoadTrails(url) {
    ---------------------------------------------------------------------- */
 
 function jqDescribeError(jqXHR, textStatus) {
-   if(jqXHR === 0) {
+   if(jqXHR.status === 0) {
       return "Could not reach the server. Check your connection.";
    }
 
@@ -75,7 +75,7 @@ function jqRenderTrails(trails, $list) {
         .addClass("fw-semibold")
         .text(trail.name);
 
-      const $description = $("<span")
+      const $description = $("<span>")
         .addClass("text-body-secondary ms-2")
         .text(`${trail.km} km · ${trail.rating}`);
 
